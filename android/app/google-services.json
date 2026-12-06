@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878954779419",
+    "project_id": "brailletouch-f6722",
+    "storage_bucket": "brailletouch-f6722.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878954779419:android:b83f7ce9f66ea7331079be",
+        "android_client_info": {
+          "package_name": "com.brailletouch.braille_touch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcCFNX2qnv3QKHMNHkLPu9utariQhX3xA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
